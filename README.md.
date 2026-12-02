@@ -1,0 +1,23 @@
+# Outpatient Clinic HVAC Simulator
+
+An interactive web-based HVAC cooling load and ventilation simulation tool designed for a small healthcare building.
+
+## Features
+- City-based climate selection
+- Indoor temperature and supply air settings
+- Occupancy and equipment load adjustment
+- Cooling load estimation
+- Room-wise HVAC planning
+- Airflow and duct sizing visualization
+- Interactive floor plan
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Live Demo
+https://eklavyaaaak.github.io/outpatient-clinic-hvac-simulator/
+
+## Project Type
+Mechanical Engineering | HVAC | Building Services
